@@ -47,7 +47,22 @@ Signing in with a Microsoft work account from an organization with Decky Enterpr
         Claude redirects you to Decky's sign-in page. Sign in with your Decky account (Google or Microsoft), then click **Allow access** on the [consent screen](#the-consent-screen).
       </Step>
       <Step title="Done">
-        Decky issues Claude a token, which is refreshed automatically. Connectors belong to your Claude account, so Decky is also there in the Claude desktop app.
+        Decky issues Claude a token, which is refreshed automatically. Connectors belong to your Claude account, so Decky is also there in the Claude desktop app and the Claude mobile apps.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Claude Code">
+    <Steps>
+      <Step title="Add the server">
+        ```bash
+        claude mcp add --transport http decky-ai https://mcp.decky-ai.com/mcp
+        ```
+      </Step>
+      <Step title="Authorize">
+        Run `/mcp` in Claude Code, select **decky-ai** and choose **Authenticate**. Sign in to Decky in the browser window that opens and click **Allow access** on the [consent screen](#the-consent-screen).
+      </Step>
+      <Step title="Done">
+        Claude Code stores the token and refreshes it automatically. For scripts or CI without a browser, use an [API key](#api-key) instead.
       </Step>
     </Steps>
   </Tab>
