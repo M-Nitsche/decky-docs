@@ -16,9 +16,10 @@ description: "Fixes for the most common connection, generation, and credit issue
 
     **Claude Code / Cursor:**
 
-    1. Confirm the server URL is exactly `https://mcp.decky-ai.com/mcp` (no trailing slash).
-    2. Check the `Authorization` header is `Bearer dk_live_YOUR_KEY` (not `Token`, not `API-Key`).
-    3. If you use a config file, check it for syntax errors at [jsonlint.com](https://jsonlint.com).
+    1. Confirm the server URL is exactly `https://mcp.decky-ai.com/mcp`.
+    2. Claude Code signed in through the browser: run `claude mcp list`. If **decky-ai** shows **Needs authentication**, run `/mcp`, select **decky-ai** and choose **Authenticate**.
+    3. Using an API key: check the `Authorization` header is `Bearer dk_live_YOUR_KEY` (not `Token`, not `API-Key`).
+    4. If you use a config file, check it for syntax errors at [jsonlint.com](https://jsonlint.com).
 
     **Other MCP clients:**
 

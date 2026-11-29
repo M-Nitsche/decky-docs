@@ -11,11 +11,11 @@ Signing in with a Microsoft work account from an organization with Decky Enterpr
 
 <Tabs>
   <Tab title="Claude (web and desktop)">
-    Decky AI is in Claude's connector directory, so there is no URL or API key to copy: you connect it and sign in with your Decky account. Connectors belong to your Claude account, so you connect Decky once and it is there on claude.ai and in the Claude desktop app.
+    Decky AI is in Claude's connector directory, so there is no URL or API key to copy: you connect it and sign in with your Decky account. Connectors belong to your Claude account, so you connect Decky once and it is there on claude.ai, in the Claude desktop app and in the Claude mobile apps.
 
     <Steps>
       <Step title="Find Decky AI in the directory">
-        Open [Decky AI in Claude's directory](https://claude.ai/directory/connectors/decky-ai), or go to [claude.ai/directory](https://claude.ai/directory) and search for **Decky AI**. It's listed as a **Community** connector by Decky AI.
+        Open [Decky AI in Claude's directory](https://claude.ai/directory/connectors/decky-ai), or go to [claude.ai/directory](https://claude.ai/directory) and search for **Decky AI**. It's listed as a **Community** connector.
       </Step>
       <Step title="Connect">
         Click **Connect**.
@@ -91,22 +91,31 @@ Signing in with a Microsoft work account from an organization with Decky Enterpr
   </Tab>
 
   <Tab title="Claude Code">
+    Claude Code signs in to Decky through your browser, so there is no API key to copy.
+
     <Steps>
-      <Step title="Get your API key">
-        Create one at [app.decky-ai.com](https://app.decky-ai.com) → **API keys**. Copy it immediately.
-      </Step>
       <Step title="Add the server">
         ```bash
-        claude mcp add decky-ai --transport http https://mcp.decky-ai.com/mcp \
-          -H "Authorization: Bearer dk_live_YOUR_KEY_HERE"
+        claude mcp add --transport http decky-ai https://mcp.decky-ai.com/mcp
         ```
+        `claude mcp list` now shows **decky-ai** with **Needs authentication**.
       </Step>
-      <Step title="Verify the connection">
-        ```bash
-        claude mcp list
-        ```
+      <Step title="Sign in">
+        In Claude Code, run `/mcp`, select **decky-ai** and choose **Authenticate**. Your browser opens Decky's sign-in page. Sign in with the same account as [app.decky-ai.com](https://app.decky-ai.com) and click **Allow access** on the [consent screen](/authentication#the-consent-screen). Because Claude Code runs on your computer, the page asks you to continue only if you started the connection yourself.
+      </Step>
+      <Step title="Generate a deck">
+        Ask Claude Code for a deck. It calls `create_deck` and gives you the download link when the deck is ready.
       </Step>
     </Steps>
+
+    <Accordion title="Use an API key instead (scripts and CI)">
+      Where no browser is available, create a key at [app.decky-ai.com](https://app.decky-ai.com) → **API keys** and add the server with it:
+
+      ```bash
+      claude mcp add decky-ai --transport http https://mcp.decky-ai.com/mcp \
+        -H "Authorization: Bearer dk_live_YOUR_KEY_HERE"
+      ```
+    </Accordion>
   </Tab>
 
   <Tab title="Cursor">
