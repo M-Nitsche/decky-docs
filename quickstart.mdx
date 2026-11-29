@@ -11,33 +11,14 @@ Signing in with a Microsoft work account from an organization with Decky Enterpr
 
 <Tabs>
   <Tab title="Claude (web and desktop)">
-    The fastest way to get started: you sign in with your Decky account, so there is no API key to copy or store. Connectors belong to your Claude account, so you add Decky once and it is there on claude.ai and in the Claude desktop app.
+    Decky AI is in Claude's connector directory, so there is no URL or API key to copy: you connect it and sign in with your Decky account. Connectors belong to your Claude account, so you connect Decky once and it is there on claude.ai and in the Claude desktop app.
 
     <Steps>
-      <Step title="Open Connectors">
-        In Claude's sidebar, click **Customize**. On the **Connectors** tab, click **Add**, then **Add custom connector**. You can also go straight to [claude.ai/customize/connectors](https://claude.ai/customize/connectors).
-
-        <Frame>
-          <img src="/images/connect-claude/1-add-custom-connector.png" alt="Claude's Customize page on the Connectors tab, with Customize in the sidebar, the Add button and the Add custom connector menu item highlighted" />
-        </Frame>
+      <Step title="Find Decky AI in the directory">
+        Open [Decky AI in Claude's directory](https://claude.ai/directory/connectors/decky-ai), or go to [claude.ai/directory](https://claude.ai/directory) and search for **Decky AI**. It's listed as a **Community** connector by Decky AI.
       </Step>
-      <Step title="Enter the name and URL">
-        Enter `Decky AI` as the name and paste this as the MCP server URL, then click **Continue**:
-
-        ```text
-        https://mcp.decky-ai.com/mcp
-        ```
-
-        <Frame>
-          <img src="/images/connect-claude/2-name-and-url.png" alt="The Add custom connector dialog with the name Decky AI and the URL https://mcp.decky-ai.com/mcp filled in, and the Continue button highlighted" />
-        </Frame>
-      </Step>
-      <Step title="Keep the detected settings">
-        Claude checks Decky's server and marks the right settings **Detected**: **Sign in now** and **Register automatically**. Change nothing, scroll to the bottom of the dialog, and click **Add**.
-
-        <Frame>
-          <img src="/images/connect-claude/3-detected-settings.png" width="460" alt="The second step of the dialog. Sign in now and Register automatically are selected and tagged Detected, and the Add button at the bottom is highlighted" />
-        </Frame>
+      <Step title="Connect">
+        Click **Connect**.
       </Step>
       <Step title="Sign in to Decky">
         Claude opens Decky's sign-in page. Use the same account as [app.decky-ai.com](https://app.decky-ai.com). If you don't have one, a free account is created automatically. Then click **Allow access** on the [consent screen](/authentication#the-consent-screen).
@@ -69,10 +50,42 @@ Signing in with a Microsoft work account from an organization with Decky Enterpr
     </Steps>
 
     <Note>
-    **Claude Team or Enterprise:** only an owner can add a custom connector. An owner adds Decky once under **Organization settings → Connectors**: click **Add**, hover over **Custom**, then select **Web**. Everyone else then finds **Decky AI** under **Customize → Connectors** and clicks **Connect**.
-
-    **Claude Free:** the plan allows one custom connector.
+    **Claude Team or Enterprise:** if **Connect** isn't available to you, an owner may need to allow Decky AI for your organization under **Organization settings → Connectors**.
     </Note>
+
+    <Accordion title="Add Decky by URL instead">
+      You can also add Decky as a custom connector with the URL `https://mcp.decky-ai.com/mcp`. Add it only once: if Decky AI from the directory is already connected, use that one.
+
+      <Steps>
+        <Step title="Open Connectors">
+          In Claude's sidebar, click **Customize**. On the **Connectors** tab, click **Add**, then **Add custom connector**. You can also go straight to [claude.ai/customize/connectors](https://claude.ai/customize/connectors).
+
+          <Frame>
+            <img src="/images/connect-claude/1-add-custom-connector.png" alt="Claude's Customize page on the Connectors tab, with Customize in the sidebar, the Add button and the Add custom connector menu item highlighted" />
+          </Frame>
+        </Step>
+        <Step title="Enter the name and URL">
+          Enter `Decky AI` as the name and paste this as the MCP server URL, then click **Continue**:
+
+          ```text
+          https://mcp.decky-ai.com/mcp
+          ```
+
+          <Frame>
+            <img src="/images/connect-claude/2-name-and-url.png" alt="The Add custom connector dialog with the name Decky AI and the URL https://mcp.decky-ai.com/mcp filled in, and the Continue button highlighted" />
+          </Frame>
+        </Step>
+        <Step title="Keep the detected settings">
+          Claude checks Decky's server and marks the right settings **Detected**: **Sign in now** and **Register automatically**. Change nothing, scroll to the bottom of the dialog, and click **Add**.
+
+          <Frame>
+            <img src="/images/connect-claude/3-detected-settings.png" width="460" alt="The second step of the dialog. Sign in now and Register automatically are selected and tagged Detected, and the Add button at the bottom is highlighted" />
+          </Frame>
+        </Step>
+      </Steps>
+
+      **Claude Team or Enterprise:** only an owner can add a custom connector, under **Organization settings → Connectors**: click **Add**, hover over **Custom**, then select **Web**. **Claude Free:** the plan allows one custom connector.
+    </Accordion>
 
     The Claude screens above are recreated from claude.ai as of November 2026. If yours look different, [Anthropic's guide](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) has the current steps.
   </Tab>
