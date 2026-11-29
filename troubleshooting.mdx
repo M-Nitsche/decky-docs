@@ -9,9 +9,9 @@ description: "Fixes for the most common connection, generation, and credit issue
   <Accordion title="Your assistant says Decky tools are not available" icon="plug-circle-xmark">
     **Claude (web and desktop):**
 
-    1. Go to [claude.ai/customize/connectors](https://claude.ai/customize/connectors), open **Decky AI**, and check that the page shows **Disconnect**. If it shows **Connect**, click it and sign in.
+    1. Go to [claude.ai/customize/connectors](https://claude.ai/customize/connectors), open **Decky AI**, and check that the page shows **Disconnect**. If it shows **Connect**, click it and sign in. If Decky AI isn't there, connect it from [Claude's directory](https://claude.ai/directory/connectors/decky-ai).
     2. In your chat, click **+**, open **Connectors**, and check that the **Decky AI** switch is on.
-    3. If the connector shows an error, remove it and add `https://mcp.decky-ai.com/mcp` again, as in the [Quickstart](/quickstart).
+    3. If the connector shows an error, disconnect it and connect it again from [Claude's directory](https://claude.ai/directory/connectors/decky-ai), as in the [Quickstart](/quickstart).
     4. Make sure you signed in to Decky with the same account as on the dashboard.
 
     **Claude Code / Cursor:**
@@ -27,7 +27,7 @@ description: "Fixes for the most common connection, generation, and credit issue
   </Accordion>
 
   <Accordion title="A connector with this URL already exists in your organization" icon="clone">
-    Claude shows this when you add `https://mcp.decky-ai.com/mcp` and your Claude account or organization already has it. **Continue** stays disabled.
+    Claude shows this when you add `https://mcp.decky-ai.com/mcp` as a custom connector and your Claude account or organization already has Decky AI, from the directory or added by URL. **Continue** stays disabled.
 
     Cancel the dialog and use the existing connector: find it under **Customize → Connectors** on the **Yours** tab and click **Connect** if it isn't connected yet. To add it again from the start, remove the existing one first.
   </Accordion>
