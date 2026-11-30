@@ -1,0 +1,56 @@
+---
+title: "Install the PowerPoint add-in"
+description: "How organizations with Decky Enterprise bring the add-in to PowerPoint: central deployment, a manifest upload or an installation package for Windows."
+---
+
+Decky Enterprise comes as a PowerPoint add-in made for your organization. You receive it as a manifest file, a small XML file that tells PowerPoint where to load Decky from. Don't have yours yet? [Request enterprise access](https://decky-ai.com/contact).
+
+| Way | Who does it | When |
+|---|---|---|
+| [Central deployment](#central-deployment) | A Microsoft 365 admin, once | Recommended for every rollout |
+| [Manifest upload](#manifest-upload) | Each user | Trying Decky before a rollout |
+| [Installation package for Windows](#installation-package-for-windows) | Each user, or IT for them | Central deployment isn't possible yet |
+
+## Central deployment
+
+An admin deploys the add-in once from the Microsoft 365 admin center. It then appears for everyone you choose, in PowerPoint on Windows, Mac and the web, and stays installed.
+
+<Steps>
+  <Step title="Open Integrated apps">
+    Sign in to [admin.microsoft.com](https://admin.microsoft.com) as a Global Administrator and go to **Settings → Integrated apps**.
+  </Step>
+  <Step title="Upload the manifest">
+    Choose **Upload custom apps**, pick **Office add-in** as the app type and upload your organization's manifest file.
+  </Step>
+  <Step title="Choose who gets it">
+    Assign the whole organization, or specific users or groups for a pilot. You can widen it later without uploading again.
+  </Step>
+  <Step title="Finish the deployment">
+    Users see Decky AI on the **Home** tab after they close and reopen PowerPoint. The rollout can take up to 24 hours to reach everyone.
+  </Step>
+</Steps>
+
+The [step-by-step guide with screenshots](https://decky-ai.com/installation) also covers the two optional admin roles, assigned in Microsoft Entra: **Decky.OrgAdmin** manages your company masters and style guide, **Decky.SlideLibraryAdmin** your organization's slide library.
+
+## Manifest upload
+
+To try Decky before a rollout, a user can add the add-in from the manifest file, if your organization lets users add add-ins themselves.
+
+<Steps>
+  <Step title="Open your add-ins">
+    In PowerPoint, choose **Home → Add-ins → More Add-ins** and open **My Add-ins**.
+  </Step>
+  <Step title="Upload the manifest">
+    Choose **Upload My Add-in** and select your organization's manifest file. Decky AI opens in PowerPoint.
+  </Step>
+</Steps>
+
+<Note>
+Menu names differ slightly between PowerPoint versions. Depending on your organization's settings, an add-in uploaded this way can disappear again, most often in PowerPoint on the web. For lasting use, deploy it centrally.
+</Note>
+
+## Installation package for Windows
+
+If your organization can't deploy add-ins centrally yet and users can't upload them, we provide an installation package for PowerPoint on Windows. Each user runs it once, without admin rights, and Decky AI stays in PowerPoint from then on. Your IT can also roll it out with its software distribution.
+
+[Contact us](https://decky-ai.com/contact) to get the package for your organization.

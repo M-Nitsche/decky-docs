@@ -53,6 +53,10 @@
         "pages": ["brand-templates", "slide-library", "interactive-cards", "credits-and-plans"]
       },
       {
+        "group": "Decky Enterprise",
+        "pages": ["enterprise-installation"]
+      },
+      {
         "group": "Tool Reference",
         "pages": [
           "tools/index",
