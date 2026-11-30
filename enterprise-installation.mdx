@@ -1,0 +1,127 @@
+---
+title: "Install the PowerPoint add-in"
+description: "How organizations with Decky Enterprise bring the add-in to PowerPoint: central deployment from the Microsoft 365 admin center, or an installation package for Windows and Mac."
+---
+
+Decky Enterprise comes as a PowerPoint add-in made for your organization. You receive it as a manifest file, a small XML file that tells PowerPoint where to load Decky from. It contains no code and none of your data. Don't have yours yet? [Request enterprise access](https://decky-ai.com/contact).
+
+| Way | Who does it | When |
+|---|---|---|
+| [Central deployment](#central-deployment) | A Microsoft 365 admin, once | Recommended for every rollout |
+| [Installation package for Windows and Mac](#without-central-deployment) | Each user, or IT for them | Central deployment isn't possible yet |
+
+## Central deployment
+
+An admin deploys the add-in once from the Microsoft 365 admin center. It then appears for everyone you choose, in PowerPoint on Windows, Mac and the web, and stays installed.
+
+### Before you start
+
+- **Admin role:** a Global Administrator account for [admin.microsoft.com](https://admin.microsoft.com). Other admin roles can manage apps that are already deployed, but can't upload new ones.
+- **Manifest file:** the file we send you when your enterprise plan starts.
+- **Microsoft 365 plan:** one that includes the PowerPoint desktop app, such as Business Standard, Business Premium, E3 or E5.
+
+### Deploy in seven steps
+
+<Steps>
+  <Step title="Open Integrated apps">
+    Sign in to [admin.microsoft.com](https://admin.microsoft.com) as a Global Administrator and go to **Settings → Integrated apps**. If you don't see **Integrated apps**, your account doesn't have the Global Administrator role.
+
+    <Frame>
+      <img src="/images/enterprise-installation/1-home-integrated-app.png" alt="Microsoft 365 admin center showing the Integrated apps overview" />
+    </Frame>
+  </Step>
+  <Step title="Upload a custom app">
+    Choose **Upload custom apps** at the top of the page. Pick **Office add-in** as the app type and **Upload manifest file**.
+
+    <Frame>
+      <img src="/images/enterprise-installation/2-upload-custom-app.png" alt="Upload custom apps dialog in the Microsoft 365 admin center" />
+    </Frame>
+  </Step>
+  <Step title="Upload the manifest">
+    Drop your organization's manifest file into the upload area. The admin center checks it and shows the add-in's name and publisher: confirm they read Decky AI and Maven Labs UG, then continue.
+
+    <Frame>
+      <img src="/images/enterprise-installation/3-upload-manifest-xml.png" alt="Manifest upload step with the Decky AI manifest selected" />
+    </Frame>
+  </Step>
+  <Step title="Choose who gets it">
+    Assign the entire organization, a Microsoft 365 group or individual users. Many organizations start with a pilot group and widen it later, which works from the same screen without uploading again.
+
+    <Frame>
+      <img src="/images/enterprise-installation/4-add-to-entire-organization.png" alt="Assigning the Decky AI add-in to the entire organization" />
+    </Frame>
+  </Step>
+  <Step title="Accept the permissions">
+    Review the permissions the add-in requests and choose **Accept permissions** to consent for everyone in scope. This is the standard consent for Office add-ins: Decky AI only runs while a user has it open in PowerPoint.
+
+    <Frame>
+      <img src="/images/enterprise-installation/5-accept-permissions.png" alt="Accept permissions screen for the Decky AI add-in" />
+    </Frame>
+  </Step>
+  <Step title="Finish the deployment">
+    Review the summary and choose **Finish deployment**. The add-in usually reaches users within a few hours, and always within 24 hours.
+
+    <Frame>
+      <img src="/images/enterprise-installation/6-deployment-completed.png" alt="Deployment completed confirmation in the Microsoft 365 admin center" />
+    </Frame>
+  </Step>
+  <Step title="Open PowerPoint">
+    Users find **Decky AI** on the **Home** tab. It opens as a pane next to the slide, and they sign in with their Microsoft 365 account, with no separate password. If the button isn't there yet, they close PowerPoint completely and open it again.
+
+    <Frame>
+      <img src="/images/enterprise-installation/7-power-point-open.png" alt="Decky AI open as a pane next to a slide in PowerPoint" />
+    </Frame>
+  </Step>
+</Steps>
+
+### After the rollout
+
+- **Change who has it** at any time under **Settings → Integrated apps → Decky AI → Users**.
+- **Remove it for everyone** under **Settings → Integrated apps → Decky AI → Remove app**. Users lose access the next time they start PowerPoint.
+
+### Admin roles
+
+Two optional roles let colleagues manage what your whole organization shares. Both are assigned in Microsoft Entra.
+
+| Role | Lets them |
+|---|---|
+| **Decky.OrgAdmin** | Manage your company masters and style guide, and the organization's slide library |
+| **Decky.SlideLibraryAdmin** | Publish, edit and delete slides in the organization's slide library |
+
+<Steps>
+  <Step title="Open the enterprise app">
+    In the [Microsoft Entra admin center](https://entra.microsoft.com), go to **Identity → Applications → Enterprise applications** and open **Decky AI**.
+  </Step>
+  <Step title="Add the assignment">
+    Choose **Users and groups → Add user/group** and pick the user or group.
+  </Step>
+  <Step title="Choose the role">
+    Under **Select a role**, choose **Decky Org Admin** or **Decky Slide Library Admin**, then **Assign**.
+  </Step>
+  <Step title="Sign in again">
+    The role takes effect once they sign out of Decky AI and back in.
+  </Step>
+</Steps>
+
+## Without central deployment
+
+If your organization can't deploy add-ins centrally yet, we provide an installation package for PowerPoint on Windows and Mac. Each user runs it once, without admin rights, or your IT rolls it out with its software distribution. Decky AI then stays in PowerPoint.
+
+[Contact us](https://decky-ai.com/contact) to get the package for your organization.
+
+## Troubleshooting
+
+<AccordionGroup>
+  <Accordion title="Decky AI doesn't appear in PowerPoint">
+    Close PowerPoint completely and open it again: add-ins load when PowerPoint starts. If it still isn't there 24 hours after the deployment, check that the user is listed under **Settings → Integrated apps → Decky AI → Users**.
+  </Accordion>
+  <Accordion title="The admin center says the manifest is invalid">
+    You're most likely uploading an older manifest. Write to [hello@decky-ai.com](mailto:hello@decky-ai.com) and we'll send you the current one.
+  </Accordion>
+  <Accordion title="A colleague can't edit the company masters or style guide">
+    That needs the **Decky.OrgAdmin** role. Assign it as described under [Admin roles](#admin-roles), then they sign out of Decky AI and back in.
+  </Accordion>
+  <Accordion title="A colleague can't publish to the organization's slide library">
+    That needs the **Decky.SlideLibraryAdmin** role, or **Decky.OrgAdmin**, which includes it. Assign it as described under [Admin roles](#admin-roles), then they sign out of Decky AI and back in.
+  </Accordion>
+</AccordionGroup>
