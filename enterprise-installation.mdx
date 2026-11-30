@@ -1,6 +1,6 @@
 ---
 title: "Install the PowerPoint add-in"
-description: "How organizations with Decky Enterprise bring the add-in to PowerPoint: central deployment, a manifest upload or an installation package for Windows."
+description: "How organizations with Decky Enterprise bring the add-in to PowerPoint: central deployment, a manifest upload, or an installation on each Windows or Mac computer."
 ---
 
 Decky Enterprise comes as a PowerPoint add-in made for your organization. You receive it as a manifest file, a small XML file that tells PowerPoint where to load Decky from. Don't have yours yet? [Request enterprise access](https://decky-ai.com/contact).
@@ -9,7 +9,7 @@ Decky Enterprise comes as a PowerPoint add-in made for your organization. You re
 |---|---|---|
 | [Central deployment](#central-deployment) | A Microsoft 365 admin, once | Recommended for every rollout |
 | [Manifest upload](#manifest-upload) | Each user | Trying Decky before a rollout |
-| [Installation package for Windows](#installation-package-for-windows) | Each user, or IT for them | Central deployment isn't possible yet |
+| [Installation on Windows or Mac](#without-central-deployment) | Each user, or IT for them | Central deployment isn't possible yet |
 
 ## Central deployment
 
@@ -49,8 +49,28 @@ To try Decky before a rollout, a user can add the add-in from the manifest file,
 Menu names differ slightly between PowerPoint versions. Depending on your organization's settings, an add-in uploaded this way can disappear again, most often in PowerPoint on the web. For lasting use, deploy it centrally.
 </Note>
 
-## Installation package for Windows
+## Without central deployment
 
-If your organization can't deploy add-ins centrally yet and users can't upload them, we provide an installation package for PowerPoint on Windows. Each user runs it once, without admin rights, and Decky AI stays in PowerPoint from then on. Your IT can also roll it out with its software distribution.
+If your organization can't deploy add-ins centrally yet and users can't upload them, Decky AI can be installed on each computer instead. It needs no admin rights and stays in PowerPoint from then on.
 
-[Contact us](https://decky-ai.com/contact) to get the package for your organization.
+### Windows
+
+We provide an installation package for PowerPoint on Windows. Each user runs it once, or your IT rolls it out with its software distribution. [Contact us](https://decky-ai.com/contact) to get the package for your organization.
+
+### Mac
+
+On a Mac, each user puts the manifest file into PowerPoint's add-in folder:
+
+<Steps>
+  <Step title="Open PowerPoint's add-in folder">
+    In Finder, choose **Go → Go to Folder** and enter `~/Library/Containers/com.microsoft.Powerpoint/Data/Documents/`. If you haven't opened PowerPoint on this Mac yet, open it once first.
+  </Step>
+  <Step title="Add the manifest">
+    Create a folder named `wef` there if it doesn't exist, and copy your organization's manifest file into it.
+  </Step>
+  <Step title="Restart PowerPoint">
+    Quit PowerPoint completely and open it again. Decky AI appears on the **Home** tab.
+  </Step>
+</Steps>
+
+Would you rather have an installation package for Mac? [Contact us](https://decky-ai.com/contact).
